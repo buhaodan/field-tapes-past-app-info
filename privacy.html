@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — The Field Tapes Past</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans SC",Roboto,Helvetica,Arial,sans-serif; line-height:1.75; color:#1c1c1e; background:#f7f7f8; }
+  main { max-width:760px; margin:0 auto; padding:56px 22px 96px; }
+  h1 { font-size:26px; margin:0 0 6px; letter-spacing:-.01em; }
+  .sub { color:#6b6b70; font-size:14px; margin-bottom:28px; }
+  h2 { font-size:17px; margin:30px 0 8px; }
+  p, li { font-size:15px; }
+  ul { padding-left:20px; }
+  nav { margin-bottom:32px; font-size:14px; }
+  nav a { color:#0a6cff; text-decoration:none; margin-right:16px; }
+  footer { margin-top:40px; color:#8a8a8f; font-size:13px; }
+  a { color:#0a6cff; }
+  @media (prefers-color-scheme: dark) { body { background:#0f0f10; color:#ececf0; } .sub, footer { color:#9a9aa0; } }
+</style>
+</head>
+<body>
+<main>
+  <h1>Privacy Policy</h1>
+  <div class="sub">The Field Tapes Past · 隐私政策 · Effective 2026-12-11</div>
+  <nav>
+    <a href="./index.html">应用说明 / App info</a>
+    <a href="./privacy.html">隐私政策 / Privacy</a>
+    <a href="./terms.html">服务条款 / Terms</a>
+  </nav>
+
+  <h2>1. 适用范围 / Scope</h2>
+  <p>本隐私政策适用于“The Field Tapes Past”（下称“本应用”）与 Google API（YouTube Data API v3、YouTube Analytics API）之间的集成。本应用仅由频道所有者本人使用，不向公众或其他第三方提供服务，也不收集、存储任何第三方用户的数据。</p>
+  <p>This policy covers the integration between the app “The Field Tapes Past” (“the app”) and Google APIs (YouTube Data API v3 and YouTube Analytics API). The app is used exclusively by the owner of the YouTube channel “The Field Tapes: Past”. It is not offered to other users and does not collect or store data belonging to third-party users.</p>
+
+  <h2>2. 访问的 Google 用户数据 / Google user data accessed</h2>
+  <p>经频道所有者授权后，本应用会访问以下数据，且仅限于该频道所有者自己的 Google 账号与频道：</p>
+  <ul>
+    <li>频道基本信息（频道 ID、频道名）</li>
+    <li>该账号下已发布视频的元数据（视频 ID、标题、状态）</li>
+    <li>该频道的 YouTube Analytics 报告（观看次数、观看时长、流量来源、留存等）</li>
+  </ul>
+  <p>授权之后，应用可代表该账号上传视频、上传字幕与缩略图、将视频加入播放列表、设置定时发布。</p>
+  <p>After the channel owner grants consent, the app accesses only that owner's own channel: channel ID and title, metadata of the owner's own videos, and the owner's own YouTube Analytics reports. It may act on that account to upload videos, upload captions and thumbnails, add videos to playlists, and schedule publication.</p>
+
+  <h2>3. 数据如何存储 / How data is stored</h2>
+  <ul>
+    <li>OAuth 客户端凭据与 refresh token 仅保存在运行该脚本的本人电脑本地（<code>.env</code> 文件），不传输到任何第三方服务器。</li>
+    <li>拉取的运营统计数据保存为本地文件，仅用于本人复盘。</li>
+    <li>本应用不建立外部数据库，无云端后台，不向任何人出售、出租或共享 Google 用户数据。</li>
+  </ul>
+  <p>OAuth credentials and the refresh token are stored only in a local <code>.env</code> file on the owner's own computer. Analytics data is saved as local files for the owner's own reporting. There is no backend, no external database, and no sale, rental, or sharing of Google user data with anyone.</p>
+
+  <h2>4. 数据保留与删除 / Retention and deletion</h2>
+  <p>数据仅保留在本人电脑上。撤销访问并删除本地凭据即可终止一切数据访问：在 <a href="https://myaccount.google.com/permissions">Google 账号第三方访问权限</a> 页面移除本应用，并删除本机 <code>.env</code> 文件。</p>
+  <p>Data stays on the owner's machine. To revoke access and erase the tokens, remove the app at <a href="https://myaccount.google.com/permissions">Google Account third-party access</a> and delete the local <code>.env</code> file.</p>
+
+  <h2>5. 与 Google API 服务用户数据政策的一致性 / Limited Use</h2>
+  <p>本应用对 Google API 所返回信息的使仅限用于上文说明的用途。本应用不将 Google 用户数据用于广告、不向信用报告机构或任何数据经纪商转让，也不用于训练通用 AI 模型，不使用人工读取这些数据（除安全排查、法律要求或本人主动授权场景外）。</p>
+  <p>The app's use of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements: no advertising use, no transfer to data brokers or credit bureaus, no use for training generalized AI models, and no human reading of the data except for security, legal compliance, or with the owner's explicit consent.</p>
+
+  <h2>6. 联系方式 / Contact</h2>
+  <p>如有疑问，请联系 <a href="mailto:sunbin7716@gmail.com">sunbin7716@gmail.com</a>。</p>
+
+  <footer>最后更新 / Last updated: 2026-12-11</footer>
+</main>
+</body>
+</html>
